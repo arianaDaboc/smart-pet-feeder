@@ -153,5 +153,5 @@
   <circle cx="1344" cy="300" r="74" fill="url(#play)" stroke="#a7f3d0" stroke-width="5"/>
   <path d="M1322 262 L1322 338 L1386 300 Z" fill="#ffffff" stroke="#ffffff" stroke-width="6" stroke-linejoin="round"/>
 
-  <text x="1344" y="520" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" fill="#c7d5e3"><tspan font-weight="800" fill="#ffffff">Watch the demo</tspan> · full video · in browser</text>
+  <text x="1344" y="520" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" fill="#c7d5e3"><tspan font-weight="800" fill="#ffffff">Watch the demo</tspan> · 8 min · in browser</text>
 </svg>
