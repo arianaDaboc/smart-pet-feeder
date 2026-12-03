@@ -2,6 +2,20 @@
 
 Guardian AI is an IoT pet-feeding system that combines local visual recognition, physical PIR motion confirmation and deterministic Arduino control.
 
+<p align="center">
+  <a href="https://arianadaboc.github.io/smart-pet-feeder/demo.html">
+    <img src="documentation/assets/demo-preview.svg" alt="Guardian AI Smart Pet Feeder - watch the demo" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://arianadaboc.github.io/smart-pet-feeder/demo.html"><b>▶ Watch the demo</b></a> ·
+  <a href="#how-the-product-works">How it works</a> ·
+  <a href="#feeding-modes">Feeding modes</a> ·
+  <a href="#key-features">Features</a> ·
+  <a href="documentation/Guardian-AI-Project-Documentation-EN.pdf">Documentation</a>
+</p>
+
 Automatic feeding requires two independent conditions:
 
 1. the ESP32-CAM frame must match a registered pet through the local CLIP recognition server;
