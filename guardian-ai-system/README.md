@@ -15,7 +15,7 @@ Guardian AI is an IoT smart feeder that combines local CLIP-based pet recognitio
 
 ## Documentation
 
-The complete Romanian technical documentation is available in [DOCUMENTATION.md](DOCUMENTATION.md). It covers:
+The complete English technical documentation is available in [Guardian-AI-Project-Documentation-EN.pdf](../documentation/Guardian-AI-Project-Documentation-EN.pdf), and full setup steps are in the [main README](../README.md#getting-started). The documentation covers:
 
 - architecture and hardware wiring;
 - automatic, application and physical-button feeding modes;
